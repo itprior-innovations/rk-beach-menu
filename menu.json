@@ -16,9 +16,9 @@
           "id": "muri-mixture",
           "n": "Muri mixture",
           "p": 40,
-          "img": "assets/muri-mixture.webp",
-          "thumb": "assets/muri-mixture-t.webp",
-          "d": "Puffed rice, onion, green chilli, sev and lemon, mixed to order.",
+          "img": "assets/muri-mixture.webp?v=2",
+          "thumb": "assets/muri-mixture-t.webp?v=2",
+          "d": "Puffed rice, onion, tomato, chilli, sev and lemon.",
           "long": "Puffed rice mixed at the cart with chopped onion, green chilli, tomato, sev and a squeeze of lemon. Tell the seller how spicy you want it.",
           "spice": true
         },
@@ -26,9 +26,9 @@
           "id": "peanut-masala",
           "n": "Peanut masala",
           "p": 40,
-          "img": "assets/peanut-masala.webp",
-          "thumb": "assets/peanut-masala-t.webp",
-          "d": "Roasted peanuts tossed with onion, chilli, curry leaf and lemon.",
+          "img": "assets/peanut-masala.webp?v=2",
+          "thumb": "assets/peanut-masala-t.webp?v=2",
+          "d": "Roasted peanuts with onion, chilli and curry leaf.",
           "long": "Roasted peanuts tossed with chopped onion, green chilli, curry leaves and chilli powder, finished with a squeeze of lemon.",
           "spice": true,
           "tag": "Spicy"
@@ -37,9 +37,9 @@
           "id": "masala-batani",
           "n": "Masala batani",
           "p": 40,
-          "img": "assets/masala-batani.webp",
-          "thumb": "assets/masala-batani-t.webp",
-          "d": "Green peas with onion, coriander, chilli powder and lemon.",
+          "img": "assets/masala-batani.webp?v=2",
+          "thumb": "assets/masala-batani-t.webp?v=2",
+          "d": "Green peas with onion, coriander and chilli powder.",
           "long": "Boiled green peas with chopped onion, coriander, chilli powder and lemon, served in a steel bowl.",
           "spice": true
         }
@@ -54,32 +54,32 @@
           "id": "mirchi-bajji",
           "n": "Mirchi bajji",
           "p": 40,
-          "img": "assets/mirchi-bajji.webp",
-          "d": "Long green chilli in gram-flour batter, fried and salted.",
+          "img": "assets/mirchi-bajji.webp?v=2",
+          "d": "Long green chilli in gram-flour batter, fried hot.",
           "long": "A long green chilli dipped in gram-flour batter and fried to order, split and salted before it is handed over.",
           "spice": true,
           "tag": "Spicy",
-          "thumb": "assets/mirchi-bajji-t.webp"
+          "thumb": "assets/mirchi-bajji-t.webp?v=2"
         },
         {
           "id": "aratikaya-bajji",
           "n": "Aratikaya bajji",
           "p": 40,
-          "img": "assets/aratikaya-bajji.webp",
-          "d": "Raw banana slices in gram-flour batter, fried crisp.",
+          "img": "assets/aratikaya-bajji.webp?v=2",
+          "d": "Raw banana in gram-flour batter, fried crisp.",
           "long": "Slices of raw banana dipped in gram-flour batter and fried until the edges crisp.",
           "spice": false,
-          "thumb": "assets/aratikaya-bajji-t.webp"
+          "thumb": "assets/aratikaya-bajji-t.webp?v=2"
         },
         {
           "id": "tomato-bajji",
           "n": "Tomato bajji",
           "p": 50,
-          "img": "assets/tomato-bajji.webp",
-          "d": "Thick tomato slices in batter, fried and served hot.",
+          "img": "assets/tomato-bajji.webp?v=2",
+          "d": "Thick tomato slices in gram-flour batter.",
           "long": "Thick slices of tomato in gram-flour batter, fried and served hot with the mixture.",
           "spice": false,
-          "thumb": "assets/tomato-bajji-t.webp"
+          "thumb": "assets/tomato-bajji-t.webp?v=2"
         }
       ]
     },
@@ -92,21 +92,21 @@
           "id": "raw-mango",
           "n": "Raw mango slices",
           "p": 30,
-          "img": "assets/raw-mango.webp",
-          "d": "Sour mango slices with chilli powder and salt.",
+          "img": "assets/raw-mango.webp?v=2",
+          "d": "Sour mango with chilli powder and salt.",
           "long": "Raw mango cut into slices and dusted with chilli powder and salt.",
           "spice": true,
-          "thumb": "assets/raw-mango-t.webp"
+          "thumb": "assets/raw-mango-t.webp?v=2"
         },
         {
           "id": "tomato-slices",
           "n": "Tomato slices",
           "p": 40,
-          "img": "assets/tomato-slices.webp",
-          "d": "Sliced tomato with chilli powder, salt and lemon.",
+          "img": "assets/tomato-slices.webp?v=2",
+          "d": "Tomato with chilli powder, salt and lemon.",
           "long": "Tomato sliced at the cart and dusted with chilli powder and salt, with lemon on the side.",
           "spice": false,
-          "thumb": "assets/tomato-slices-t.webp"
+          "thumb": "assets/tomato-slices-t.webp?v=2"
         }
       ]
     }
