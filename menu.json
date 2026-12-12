@@ -1,0 +1,125 @@
+{
+  "brand": "RK Beach",
+  "title": "Muri mixture",
+  "place": "Beach Road · Visakhapatnam",
+  "kicker": "Mixed in front of you",
+  "intro": "Puffed rice, onion, chilli and lemon, mixed at the cart, handed over in a paper cone.",
+  "currency": "₹",
+  "footnote": "Prices are indicative until the shop confirms them.",
+  "sections": [
+    {
+      "id": "mixtures",
+      "title": "Mixtures",
+      "blurb": "Puffed rice and peanuts, tossed with onion, chilli, sev and lemon.",
+      "items": [
+        {
+          "id": "muri-mixture",
+          "n": "Muri mixture",
+          "p": 40,
+          "img": "assets/muri-mixture.webp",
+          "thumb": "assets/muri-mixture-t.webp",
+          "d": "Puffed rice, onion, green chilli, sev and lemon, mixed to order.",
+          "long": "Puffed rice mixed at the cart with chopped onion, green chilli, tomato, sev and a squeeze of lemon. Tell the seller how spicy you want it.",
+          "spice": true
+        },
+        {
+          "id": "peanut-masala",
+          "n": "Peanut masala",
+          "p": 40,
+          "img": "assets/peanut-masala.webp",
+          "thumb": "assets/peanut-masala-t.webp",
+          "d": "Roasted peanuts tossed with onion, chilli, curry leaf and lemon.",
+          "long": "Roasted peanuts tossed with chopped onion, green chilli, curry leaves and chilli powder, finished with a squeeze of lemon.",
+          "spice": true,
+          "tag": "Spicy"
+        },
+        {
+          "id": "masala-batani",
+          "n": "Masala batani",
+          "p": 40,
+          "img": "assets/masala-batani.webp",
+          "thumb": "assets/masala-batani-t.webp",
+          "d": "Green peas with onion, coriander, chilli powder and lemon.",
+          "long": "Boiled green peas with chopped onion, coriander, chilli powder and lemon, served in a steel bowl.",
+          "spice": true
+        }
+      ]
+    },
+    {
+      "id": "bajjis",
+      "title": "Bajjis",
+      "blurb": "Batter-fried, straight out of the kadai.",
+      "items": [
+        {
+          "id": "mirchi-bajji",
+          "n": "Mirchi bajji",
+          "p": 40,
+          "img": "assets/mirchi-bajji.webp",
+          "d": "Long green chilli in gram-flour batter, fried and salted.",
+          "long": "A long green chilli dipped in gram-flour batter and fried to order, split and salted before it is handed over.",
+          "spice": true,
+          "tag": "Spicy",
+          "thumb": "assets/mirchi-bajji-t.webp"
+        },
+        {
+          "id": "aratikaya-bajji",
+          "n": "Aratikaya bajji",
+          "p": 40,
+          "img": "assets/aratikaya-bajji.webp",
+          "d": "Raw banana slices in gram-flour batter, fried crisp.",
+          "long": "Slices of raw banana dipped in gram-flour batter and fried until the edges crisp.",
+          "spice": false,
+          "thumb": "assets/aratikaya-bajji-t.webp"
+        },
+        {
+          "id": "tomato-bajji",
+          "n": "Tomato bajji",
+          "p": 50,
+          "img": "assets/tomato-bajji.webp",
+          "d": "Thick tomato slices in batter, fried and served hot.",
+          "long": "Thick slices of tomato in gram-flour batter, fried and served hot with the mixture.",
+          "spice": false,
+          "thumb": "assets/tomato-bajji-t.webp"
+        }
+      ]
+    },
+    {
+      "id": "slices",
+      "title": "Slices & sides",
+      "blurb": "Cut fruit and vegetables with chilli powder and salt.",
+      "items": [
+        {
+          "id": "raw-mango",
+          "n": "Raw mango slices",
+          "p": 30,
+          "img": "assets/raw-mango.webp",
+          "d": "Sour mango slices with chilli powder and salt.",
+          "long": "Raw mango cut into slices and dusted with chilli powder and salt.",
+          "spice": true,
+          "thumb": "assets/raw-mango-t.webp"
+        },
+        {
+          "id": "tomato-slices",
+          "n": "Tomato slices",
+          "p": 40,
+          "img": "assets/tomato-slices.webp",
+          "d": "Sliced tomato with chilli powder, salt and lemon.",
+          "long": "Tomato sliced at the cart and dusted with chilli powder and salt, with lemon on the side.",
+          "spice": false,
+          "thumb": "assets/tomato-slices-t.webp"
+        }
+      ]
+    }
+  ],
+  "placeLine": "Beach Road, opposite the sea. Everything is mixed at the cart, to order.",
+  "placePhotos": [
+    {
+      "img": "assets/place-promenade.webp",
+      "alt": "The RK Beach promenade at dusk, food carts along the walk and the sea beyond"
+    },
+    {
+      "img": "assets/place-bowls.webp",
+      "alt": "Bowls of onion, chilli and coriander and jars of sev and peanuts on the cart at dusk"
+    }
+  ]
+}

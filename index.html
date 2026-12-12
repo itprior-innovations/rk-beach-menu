@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RK Beach | Muri mixture</title>
+<meta name="description" content="Muri mixture on Beach Road, Visakhapatnam. Puffed rice, onion, chilli and lemon, mixed at the cart.">
+<meta name="theme-color" content="#0a1619">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hero-cart.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="mark" href="#top"><span>RK</span> Beach</a>
+  <button class="ib" id="picksBtn" aria-label="My picks">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5s-7.2-4.6-7.2-10A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.2 2.9c0 5.4-7.2 10-7.2 10z"/></svg>
+  </button>
+</header>
+
+<section class="hero" id="top">
+  <img src="assets/hero-cart.webp" alt="A muri mixture cart on the RK Beach promenade at dusk, jars of sev and peanuts lit by a lamp" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="hcopy">
+    <p class="kicker" id="kicker"></p>
+    <h1 id="title"></h1>
+    <p class="intro" id="intro"></p>
+  </div>
+</section>
+
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+
+<main id="menu"></main>
+
+<section class="place">
+  <p class="mono">The place</p>
+  <div class="strip" id="strip"></div>
+  <p class="pl" id="placeLine"></p>
+</section>
+
+<footer class="foot">
+  <p id="footnote"></p>
+  <p>Photos are illustrative. <span class="itp">created by <a href="https://itprior.com/" target="_blank" rel="noopener">ITPrior Innovations Private Limited</a></span></p>
+</footer>
+
+<button class="bar" id="bar" hidden>
+  <span class="mono">MY PICKS</span>
+  <b id="barTotal"></b>
+  <span class="go">Show</span>
+</button>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="sheet" id="dish" hidden aria-modal="true" role="dialog" aria-labelledby="dName">
+  <button class="x" data-close aria-label="Close">&times;</button>
+  <div class="dimg"><img id="dImg" alt=""></div>
+  <div class="dbody">
+    <div class="l1"><h2 id="dName"></h2><p class="price" id="dPrice"></p></div>
+    <p id="dDesc"></p>
+    <div class="spice" id="dSpice"></div>
+    <button class="add" id="dAdd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5s-7.2-4.6-7.2-10A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.2 2.9c0 5.4-7.2 10-7.2 10z"/></svg><span>Add to my picks</span></button>
+  </div>
+</aside>
+
+<aside class="sheet drawer" id="drawer" hidden aria-modal="true" role="dialog" aria-labelledby="drawerH">
+  <button class="x" data-close aria-label="Close">&times;</button>
+  <h2 id="drawerH">My picks</h2>
+  <p class="dsub">Show this list to the seller and they will mix it for you.</p>
+  <ul id="plist"></ul>
+  <div class="tot"><span class="mono">TOTAL</span><b id="total"></b></div>
+  <button class="clear" id="clear">Clear all</button>
+</aside>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
