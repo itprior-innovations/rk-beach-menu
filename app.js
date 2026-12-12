@@ -18,15 +18,14 @@
     var fig;
     if (it.img) {
       fig = el('figure', null,
-        '<img src="' + esc(it.img) + '" alt="' + esc(it.n) + '"' + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">' +
-        (it.tag ? '<span class="badge">' + CHILLI + esc(it.tag) + '</span>' : ''));
+        '<img src="' + esc(it.img) + '" alt="' + esc(it.n) + '"' + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">');
     } else {
       fig = el('div', 'noimg', '');
       fig.style.display = 'none';
     }
     var heart = null;
     var meta = el('div', 'dmeta',
-      '<div class="l1"><h3>' + esc(it.n) + '</h3><p class="price">' + (it.p ? money(it.p) : '') + '</p></div>' +
+      '<div class="l1"><h3>' + esc(it.n) + (it.tag ? '<span class="badge">' + CHILLI + esc(it.tag) + '</span>' : '') + '</h3><p class="price">' + (it.p ? money(it.p) : '') + '</p></div>' +
       '<p class="desc">' + esc(it.d || '') + '</p>');
     d.appendChild(fig); d.appendChild(meta);
     d.addEventListener('click', function () { openDish(it.id); });
